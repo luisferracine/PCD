@@ -1,22 +1,18 @@
 {
-  "name": "pcd",
+  "name": "back-end",
   "version": "1.0.0",
-  "description": "",
   "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+  "type": "module",
+  "prisma": {
+    "seed": "tsx prisma/seed.ts"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/luisferracine/PCD.git"
+  "scripts": {
+    "seed": "npx prisma db seed"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "bugs": {
-    "url": "https://github.com/luisferracine/PCD/issues"
-  },
-  "homepage": "https://github.com/luisferracine/PCD#readme",
+  "description": "",
   "dependencies": {
     "@prisma/client": "^6.13.0",
     "cors": "^2.8.5",
@@ -26,7 +22,7 @@
   "devDependencies": {
     "@types/cors": "^2.8.19",
     "@types/express": "^5.0.3",
-    "@types/node": "^24.2.1",
+    "@types/node": "^24.2.0",
     "prisma": "^6.13.0",
     "ts-node-dev": "^2.0.0",
     "typescript": "^5.9.2"
